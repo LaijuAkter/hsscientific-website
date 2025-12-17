@@ -1,0 +1,17 @@
+.border
+{
+    border: 1px solid;
+    border-color: black;
+    box-shadow: yellow;
+}
+
+.bg1
+{
+    background-color: #999999;
+}
+
+.border1
+{
+    border: 2px dotted;
+    border-color: black;
+}
